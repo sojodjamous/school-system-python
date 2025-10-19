@@ -27,6 +27,8 @@ def init_db():
     conn.commit()
     conn.close()
     print("✅ Database and tables initialized successfully!")
+    print("✅ Database and tables initialized successfully!")
+
 
 if __name__ == "__main__":
     init_db()
